@@ -10,7 +10,7 @@ public class ConnectionFactory {
     private final static String USER = "root";
     private final static String PASSWORD = "mysqlPW";
 
-    public Connection getConnection() throws SQLException {
+    public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(URL, USER, PASSWORD);
     }
 }

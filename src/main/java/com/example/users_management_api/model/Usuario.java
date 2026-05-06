@@ -3,40 +3,32 @@ package com.example.users_management_api.model;
 public class Usuario {
 
     private Long id;
-    private String name;
+    private String nome;
     private String email;
     private String senha;
 
     public Usuario() {
     }
 
-    public Usuario(String name, String email, String senha) {
-        this.name = name;
-        this.email = email;
+    public Usuario(String senha, String email, String nome) {
         this.senha = senha;
-    }
-
-    public Usuario(Long id, String name, String email, String senha) {
-        this.id = id;
-        this.name = name;
         this.email = email;
+        this.nome = nome;
+    }
+
+    public Usuario(String senha, String email, String nome, Long id) {
         this.senha = senha;
-    }
-
-    public Long getId() {
-        return id;
-    }
-
-    public void setId(Long id) {
+        this.email = email;
+        this.nome = nome;
         this.id = id;
     }
 
-    public String getName() {
-        return name;
+    public String getSenha() {
+        return senha;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    public void setSenha(String senha) {
+        this.senha = senha;
     }
 
     public String getEmail() {
@@ -47,11 +39,19 @@ public class Usuario {
         this.email = email;
     }
 
-    public String getSenha() {
-        return senha;
+    public String getNome() {
+        return nome;
     }
 
-    public void setSenha(String senha) {
-        this.senha = senha;
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
     }
 }
